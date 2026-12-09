@@ -4,7 +4,7 @@ export default function Home() {
       <nav className="nav">
         <a className="brand" href="./" aria-label="TIME DEBT home">
           <span className="brandMark">↗</span>
-          <span>TIME DEBT</span>
+          <span>StudyPay</span>
           <span className="brandSlash">/ STUDY PROTOCOL</span>
         </a>
         <span className="navNote">YOUR FOCUS ACCOUNT</span>

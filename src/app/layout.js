@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "TIME DEBT — Study Protocol",
+  title: "StudyPay — Focus Better",
   description: "Make time. Pay it back. A focused study-time tracker.",
 };
 
